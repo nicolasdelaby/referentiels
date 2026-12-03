@@ -1,0 +1,5 @@
+# Python cache: recreated automatically
+__pycache__/
+# Office temporary files (Excel open)
+~$*
+.DS_Store

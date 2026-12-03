@@ -1,0 +1,12 @@
+{
+  "framework": "apqc/pcf-cross-industry",
+  "title": "CROSS INDUSTRY PROCESS CLASSIFICATION FRAMEWORK",
+  "version": "8.0",
+  "generated_on": "2026-02-25",
+  "compared_to": "7.4",
+  "source": "K016808_APQC Process Classification Framework (PCF) - Cross-Industry - Excel Version 8.0.xlsx",
+  "elements": 2017,
+  "metrics": 3284,
+  "imported_on": "2026-12-02",
+  "notice": "©2026 APQC. ALL RIGHTS RESERVED. This Process Classification Framework® (“PCF”) is the copyrighted intellectual property of APQC. APQC encourages the wide distribution, discussion, and use of the PCF for classifying and defining organizational processes. Accordingly, APQC hereby grants you a perpetual, worldwide, royalty-free license to use, copy, publish, modify, and create derivative works of the PCF, provided that all copies of the PCF and any derivative works contain a copy of this notice."
+}
