@@ -12,8 +12,6 @@ Offering services to customers. This is the act of providing service delivery as
 
 </details>
 
-  - 5.0 Deliver Services `20025` — Offering services to customers. This is the act of providing service delivery as a core business practice and covers identifying strategies for performing service delivery, managing resources, and delivering services to the customer.
-
 
 ## 5.1 Establish service delivery governance and strategies `20026`
 

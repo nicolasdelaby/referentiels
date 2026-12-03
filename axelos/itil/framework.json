@@ -1,0 +1,10 @@
+{
+  "framework": "axelos/itil",
+  "title": "ITIL 2011",
+  "versions": [
+    "2011"
+  ],
+  "current_version": "2011",
+  "last_checked": "2026-12-03",
+  "frozen": true
+}

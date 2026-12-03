@@ -43,8 +43,6 @@ Detailing practices and procedures related to the concept of developing and mana
 
 </details>
 
-  - 2.0 Develop and Manage Products and Services `10003` — Detailing practices and procedures related to the concept of developing and managing products and services. These are reflected in the process groups Govern and manage product/service development program [19696], Generate and define new product/service ideas [19698], and Develop products and services [10062].
-
 
 ## 2.1 Govern and manage product/service development program `19696`
 

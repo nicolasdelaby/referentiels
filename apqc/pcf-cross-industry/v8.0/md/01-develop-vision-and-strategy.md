@@ -10,8 +10,6 @@ Establishing a direction and vision for an organization. This involves defining 
 
 </details>
 
-  - 1.0 Develop Vision and Strategy `10002` — Establishing a direction and vision for an organization. This involves defining the business concept and long-term vision, as well as developing the business strategy and managing strategic initiatives. Processes in this category focus on creating a vision, a mission, and strategic objectives, and culminate in creating measures to ensure that the organization is moving in the desired direction.
-
 
 ## 1.1 Define the business concept and long-term vision `17040`
 

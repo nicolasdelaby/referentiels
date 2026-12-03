@@ -10,8 +10,6 @@ Relating to the design, construction, acquisition, and management of both produc
 
 </details>
 
-  - 10.0 Acquire, Construct, and Manage Assets `19207` — Relating to the design, construction, acquisition, and management of both productive and non-productive assets.
-
 
 ## 10.1 Plan and acquire assets `10937`
 

@@ -208,8 +208,6 @@ Delivering processes traditionally defined as "human resources". Process groups 
 
 </details>
 
-  - 7.0 Develop and Manage Human Resources `10007` — Delivering processes traditionally defined as "human resources". Process groups include those related to developing and maintaining workforce strategy, recruiting employees, developing and counseling employees, managing employee relations, rewarding and retaining employees, redeploying and retiring employees, managing employee information, and managing employee communications.
-
 
 ## 7.1 Develop and manage human resources (HR) planning, policies, and strategies `17043`
 

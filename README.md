@@ -1,8 +1,8 @@
 # Reference frameworks — a public map of business processes
 
-> APQC's **PCF Cross-Industry 8.0** (2,017 processes, 3,284 metrics), raw and searchable from the command
-> line or from Claude Code. Python 3 and this repository are all it needs. Independent project, not
-> affiliated with APQC.
+> APQC's **PCF Cross-Industry 8.0** (2,017 processes, 3,284 metrics) and **ITIL 2011** (26 processes and
+> 4 functions, described in our own words), searchable from the command line or from Claude Code. Python 3
+> and this repository are all it needs. Independent project, not affiliated with APQC or PeopleCert.
 
 ```bash
 git clone <URL of this repository> referentiels && cd referentiels
@@ -33,6 +33,11 @@ breakdown can be argued with, cannot be compared from one client to the next, an
 - **Measurable**: APQC attaches **3,284 metrics** to the processes, with their formula. For instance,
   under *9.2.2 Invoice customer*: "Percentage of invoices automatically generated and distributed without
   manual intervention". Enough to size a gain before and after an automation.
+
+**And for IT departments, ITIL 2011.** The 5 lifecycle stages, 26 processes and 4 functions of ITIL
+2011 — the last edition built on processes — each with a purpose, triggers, inputs, key activities,
+outputs, interfaces, owner role and metrics, **written by the contributors** (only the names are ITIL's).
+Why 2011 and not ITIL 4: [`axelos/itil/GUIDE.md`](axelos/itil/GUIDE.md).
 
 ## What it is for
 
@@ -76,7 +81,8 @@ Full mapping, gains measured with APQC's own metrics, and what the diagnosis did
 referentiels/
 ├── README.md                     this file
 ├── LICENSE                       MIT, for the code and the documentation
-├── NOTICE.md                     the frameworks' own licences (APQC)
+├── NOTICE.md                     the frameworks' own licences (APQC, ITIL)
+├── CONTRIBUTING.md               what every contribution must respect (sign-off, own words)
 ├── FRAMEWORKS.md                 the frameworks present (generated)
 ├── SKILL.md                      the Claude Code skill "referentiels": how to use them
 ├── CLAUDE.md                     how to maintain and evolve this repository
@@ -94,11 +100,14 @@ referentiels/
 │           ├── version.json            dates, counts, copyright notice
 │           ├── NOTICE.md                APQC's licence for everything in this folder (generated)
 │           └── md/                     the readable PCF: one file per category + index (generated)
+├── axelos/itil/                  ITIL 2011 — GUIDE.md, framework.json, and v2011/:
+│       └── v2011/source/         our own source: source.json + two CSV files, written by hand
 ```
 
 **Ready for more frameworks**, always laid out as `<publisher>/<framework>/v<version>/`: an industry
 PCF from APQC (`apqc/pcf-retail`…) is added with the same import command, without changing anything
-else; another publisher would get its own folder (`itil/itil4`…). Each framework keeps its versions and
+else; another publisher gets its own folder (`axelos/itil`). A framework with no file we may copy is
+written in our own words in `v<version>/source/` and imported the same way (`ref.py import …/source.json`). Each framework keeps its versions and
 its update check, and all share the same CSV format, hence the same tools.
 
 **The CSV is the working reference** (the tools read it); the Markdown is how it is displayed; the Excel
@@ -118,13 +127,13 @@ python3 ref.py search "invoice"       # find a process
 python3 ref.py show 9.5               # one element, its parent, its children, its definition
 python3 ref.py tree 3.0 --level 3     # browse a category
 python3 ref.py metrics 9.2.2          # a process's APQC metrics
-python3 ref.py check mapping.csv      # check a mapping sheet (column pcf_id)
+python3 ref.py check mapping.csv      # check a mapping sheet (column id)
 python3 ref.py list                   # frameworks present, version in use, last check
 python3 ref.py compare 7.4 8.0        # what changed between two versions (when both are present)
 ```
 
-By default, commands work on the cross-industry PCF; `--ref apqc/pcf-retail` (for instance) picks
-another one.
+By default, commands work on the cross-industry PCF; `--ref axelos/itil` (for instance) picks another
+one: `python3 ref.py show ITIL2011-SO-INC --ref axelos/itil`.
 
 **With Claude Code**: install the skill once; it triggers whenever automations or processes come up.
 
@@ -152,16 +161,18 @@ generates CSV and Markdown, and switches to the newest version. The old version 
 
 ## Contributing
 
-Issues and pull requests are welcome: a bug in `ref.py`, a pitfall for a guide, a new framework whose
-licence allows copying. `CLAUDE.md` holds the maintenance rules (layout, what is never edited by hand,
-what stays out); run `python3 -m unittest discover tests` before proposing a change to the tool.
+Issues and pull requests are welcome: a bug in `ref.py`, a pitfall for a guide, a better ITIL description
+or metric, a new framework whose licence allows it. Read [`CONTRIBUTING.md`](CONTRIBUTING.md) first:
+signed-off commits, and texts in your own words (`ref.py overlap` checks them). `CLAUDE.md` holds the
+maintenance rules.
 
 ## Source and licence
 
 - **Code and documentation** (`ref.py`, `tests/`, the `.md` files written by hand, `GUIDE.md`): MIT —
   see [`LICENSE`](LICENSE).
-- **The frameworks** (`<publisher>/<framework>/v<version>/`): their publisher's licence — see
-  [`NOTICE.md`](NOTICE.md). For APQC: free use, copy and modification, **provided the notice below is
+- **The frameworks** (`<publisher>/<framework>/v<version>/`): APQC's under APQC's licence; ITIL 2011's
+  texts are ours (MIT), only the names are ITIL's — see [`NOTICE.md`](NOTICE.md). ITIL® is a registered
+  trade mark of the PeopleCert group. For APQC: free use, copy and modification, **provided the notice below is
   reproduced** on every copy or derivative work (a client mapping or a booklet included).
 
 APQC, *Process Classification Framework — Cross-Industry*, version 8.0 (file dated 25 Feb 2026),

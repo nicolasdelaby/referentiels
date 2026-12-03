@@ -1,0 +1,45 @@
+id,hierarchy_id,category,metric_id,metric,formula,unit
+ITIL2011-SS-STR,1.1,Effectiveness,ITIL2011-SS-STR-M1,Strategic objectives achieved,Objectives achieved in the period / objectives set for the period × 100,%
+ITIL2011-SS-SPM,1.2,Effectiveness,ITIL2011-SS-SPM-M1,Services with an up-to-date business case,Services whose business case was reviewed in the last 12 months / services in the portfolio × 100,%
+ITIL2011-SS-FIN,1.3,Efficiency,ITIL2011-SS-FIN-M1,IT budget variance,(Actual IT spend − budgeted IT spend) / budgeted IT spend × 100,%
+ITIL2011-SS-FIN,1.3,Effectiveness,ITIL2011-SS-FIN-M2,IT costs allocated to a service,IT costs allocated to a service / total IT costs × 100,%
+ITIL2011-SS-DEM,1.4,Effectiveness,ITIL2011-SS-DEM-M1,Demand forecast error,|Actual usage − forecast usage| / actual usage × 100,%
+ITIL2011-SS-BRM,1.5,Effectiveness,ITIL2011-SS-BRM-M1,Customer satisfaction,Average score of customer satisfaction surveys,score
+ITIL2011-SS-BRM,1.5,Efficiency,ITIL2011-SS-BRM-M2,Complaints closed on time,Complaints closed within the agreed time / complaints received × 100,%
+ITIL2011-SD-DC,2.1,Effectiveness,ITIL2011-SD-DC-M1,Complete design packages at handover,Service design packages accepted by transition without rework / packages handed over × 100,%
+ITIL2011-SD-SCM,2.2,Effectiveness,ITIL2011-SD-SCM-M1,Live services in the catalogue,Live services recorded in the catalogue / live services × 100,%
+ITIL2011-SD-SLM,2.3,Effectiveness,ITIL2011-SD-SLM-M1,Service level targets met,Targets met in the period / targets measured × 100,%
+ITIL2011-SD-SLM,2.3,Effectiveness,ITIL2011-SD-SLM-M2,Services covered by an agreement,Live services with an agreed SLA / live services × 100,%
+ITIL2011-SD-AVM,2.4,Effectiveness,ITIL2011-SD-AVM-M1,Service availability,(Agreed service time − downtime) / agreed service time × 100,%
+ITIL2011-SD-AVM,2.4,Effectiveness,ITIL2011-SD-AVM-M2,Mean time between failures (MTBF),Total uptime / number of failures,hours
+ITIL2011-SD-CAP,2.5,Effectiveness,ITIL2011-SD-CAP-M1,Incidents caused by lack of capacity,"Count of incidents whose cause is insufficient capacity, per period",incidents
+ITIL2011-SD-ITSCM,2.6,Effectiveness,ITIL2011-SD-ITSCM-M1,Critical services with a tested recovery plan,Critical services whose recovery plan was tested in the last 12 months / critical services × 100,%
+ITIL2011-SD-ITSCM,2.6,Effectiveness,ITIL2011-SD-ITSCM-M2,Recovery time achieved in tests,Recovery time measured in test / recovery time objective × 100,%
+ITIL2011-SD-ISM,2.7,Effectiveness,ITIL2011-SD-ISM-M1,Security incidents with business impact,"Count of security incidents with business impact, per period",incidents
+ITIL2011-SD-ISM,2.7,Efficiency,ITIL2011-SD-ISM-M2,Security controls tested on schedule,Controls tested as planned / controls due for testing × 100,%
+ITIL2011-SD-SUP,2.8,Effectiveness,ITIL2011-SD-SUP-M1,Supplier targets met,Contractual targets met by suppliers / contractual targets measured × 100,%
+ITIL2011-ST-TPS,3.1,Effectiveness,ITIL2011-ST-TPS-M1,Transitions delivered on time,Transitions completed by the planned date / transitions completed × 100,%
+ITIL2011-ST-CHG,3.2,Effectiveness,ITIL2011-ST-CHG-M1,Change success rate,Changes implemented without rollback or incident / changes implemented × 100,%
+ITIL2011-ST-CHG,3.2,Effectiveness,ITIL2011-ST-CHG-M2,Incidents caused by changes,"Count of incidents caused by a change, per period",incidents
+ITIL2011-ST-CHG,3.2,Efficiency,ITIL2011-ST-CHG-M3,Emergency changes,Emergency changes / changes implemented × 100,%
+ITIL2011-ST-SACM,3.3,Effectiveness,ITIL2011-ST-SACM-M1,Configuration record accuracy,Configuration items found correct in audit / configuration items audited × 100,%
+ITIL2011-ST-RDM,3.4,Effectiveness,ITIL2011-ST-RDM-M1,Releases deployed without incident,Releases with no incident in their early-life period / releases deployed × 100,%
+ITIL2011-ST-SVT,3.5,Effectiveness,ITIL2011-ST-SVT-M1,Defects found before go-live,Defects found in testing / (defects found in testing + defects found after go-live) × 100,%
+ITIL2011-ST-CHE,3.6,Effectiveness,ITIL2011-ST-CHE-M1,Evaluations done before the decision,Changes evaluated before authorisation / changes requiring evaluation × 100,%
+ITIL2011-ST-KM,3.7,Effectiveness,ITIL2011-ST-KM-M1,Incidents resolved with a knowledge article,Incidents resolved using a knowledge article / incidents resolved × 100,%
+ITIL2011-ST-KM,3.7,Effectiveness,ITIL2011-ST-KM-M2,Articles past their review date,Knowledge articles past their review date / knowledge articles × 100,%
+ITIL2011-SO-EVT,4.1,Effectiveness,ITIL2011-SO-EVT-M1,Incidents detected by monitoring,Incidents raised from events / incidents recorded × 100,%
+ITIL2011-SO-EVT,4.1,Efficiency,ITIL2011-SO-EVT-M2,False alerts,Alerts closed with no action needed / alerts raised × 100,%
+ITIL2011-SO-INC,4.2,Efficiency,ITIL2011-SO-INC-M1,Mean time to restore service (MTTR),Sum of time from detection to restoration / incidents resolved,hours
+ITIL2011-SO-INC,4.2,Effectiveness,ITIL2011-SO-INC-M2,Incidents resolved within target,Incidents resolved within the agreed time / incidents resolved × 100,%
+ITIL2011-SO-REQ,4.3,Effectiveness,ITIL2011-SO-REQ-M1,Requests fulfilled within target,Requests fulfilled within the agreed time / requests fulfilled × 100,%
+ITIL2011-SO-PRB,4.4,Effectiveness,ITIL2011-SO-PRB-M1,Recurring incidents,Incidents linked to an already known problem / incidents recorded × 100,%
+ITIL2011-SO-PRB,4.4,Effectiveness,ITIL2011-SO-PRB-M2,Problems with a root cause found,Problems closed with a root cause identified / problems closed × 100,%
+ITIL2011-SO-ACC,4.5,Efficiency,ITIL2011-SO-ACC-M1,Time to remove access for leavers,Sum of time from leaving date to removal of access / leavers,hours
+ITIL2011-SO-SD,4.6,Effectiveness,ITIL2011-SO-SD-M1,First-contact resolution,Contacts resolved at the first contact / contacts received × 100,%
+ITIL2011-SO-SD,4.6,Efficiency,ITIL2011-SO-SD-M2,Abandoned calls,Calls abandoned before answer / calls received × 100,%
+ITIL2011-SO-TM,4.7,Efficiency,ITIL2011-SO-TM-M1,Escalations resolved within target,Incidents escalated to technical teams and resolved within target / incidents escalated × 100,%
+ITIL2011-SO-ITOM,4.8,Effectiveness,ITIL2011-SO-ITOM-M1,Scheduled jobs completed,Scheduled jobs completed without error / scheduled jobs × 100,%
+ITIL2011-SO-ITOM,4.8,Effectiveness,ITIL2011-SO-ITOM-M2,Successful restore tests,Restore tests successful / restore tests run × 100,%
+ITIL2011-SO-AM,4.9,Effectiveness,ITIL2011-SO-AM-M1,Incidents per application,"Count of incidents attributed to the application, per period",incidents
+ITIL2011-CSI-7S,5.1,Effectiveness,ITIL2011-CSI-7S-M1,Improvements delivering their benefit,Improvements whose expected benefit was confirmed / improvements completed × 100,%

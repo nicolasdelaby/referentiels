@@ -22,8 +22,6 @@ Fostering external relationships with stakeholders of the entity, including inve
 
 </details>
 
-  - 12.0 Manage External Relationships `10012` — Fostering external relationships with stakeholders of the entity, including investors, government and industry, the board of directors, and the general public. This is not related to customer management.
-
 
 ## 12.1 Build investor relationships `11010`
 

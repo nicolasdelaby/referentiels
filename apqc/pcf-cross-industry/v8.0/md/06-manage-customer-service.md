@@ -25,8 +25,6 @@ Managing interactions with current customers after the delivery of products and 
 
 </details>
 
-  - 6.0 Manage Customer Service `20085` — Managing interactions with current customers after the delivery of products and services. This includes developing and planning customer service practices with a focus on handling inquiries after sales, feedback, warranties, recalls, and other related processes.
-
 
 ## 6.1 Develop customer service strategy `10378`
 

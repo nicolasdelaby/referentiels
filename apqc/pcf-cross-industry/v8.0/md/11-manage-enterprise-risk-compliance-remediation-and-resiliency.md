@@ -29,8 +29,6 @@ Ensuring that an organization effectively manages its risk. Process groups are a
 
 </details>
 
-  - 11.0 Manage Enterprise Risk, Compliance, Remediation, and Resiliency `16437` — Ensuring that an organization effectively manages its risk. Process groups are aligned with traditional risk management activities.
-
 
 ## 11.1 Manage enterprise risk `17060`
 

@@ -192,8 +192,6 @@ Managing process groups relevant to the business of information technology withi
 
 </details>
 
-  - 8.0 Manage Information Technology (IT) `20607` — Managing process groups relevant to the business of information technology within an organization. The process groups include "Develop and manage IT customer relationships", "Develop and manage IT business strategy", " Develop and manage IT resilience and risk", " Manage information", " Develop and manage services/solutions", "Deploy services/solutions", and " Create and manage support services/solutions".
-
 
 ## 8.1 Develop and manage IT customer relationships `20608`
 

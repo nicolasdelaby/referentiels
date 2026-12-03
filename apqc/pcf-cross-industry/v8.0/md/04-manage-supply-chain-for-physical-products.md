@@ -77,8 +77,6 @@ Performing supply chain activities include planning supply chain, procuring mate
 
 </details>
 
-  - 4.0 Manage Supply Chain for Physical Products `20022` — Performing supply chain activities include planning supply chain, procuring materials and services, and managing logistics.
-
 
 ## 4.1 Plan for and align supply chain resources `10215`
 

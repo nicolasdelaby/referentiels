@@ -4,19 +4,19 @@
 
 | # | Category | Process groups | Processes | Elements |
 |---|---|---|---|---|
-| 1.0 | [Develop Vision and Strategy](01-develop-vision-and-strategy.md) | 4 | 24 | 131 |
-| 2.0 | [Develop and Manage Products and Services](02-develop-and-manage-products-and-services.md) | 3 | 12 | 108 |
-| 3.0 | [Market and Sell Products and Services](03-market-and-sell-products-and-services.md) | 5 | 31 | 214 |
-| 4.0 | [Manage Supply Chain for Physical Products](04-manage-supply-chain-for-physical-products.md) | 4 | 22 | 170 |
-| 5.0 | [Deliver Services](05-deliver-services.md) | 4 | 12 | 73 |
-| 6.0 | [Manage Customer Service](06-manage-customer-service.md) | 5 | 26 | 99 |
-| 7.0 | [Develop and Manage Human Resources](07-develop-and-manage-human-resources.md) | 8 | 37 | 166 |
-| 8.0 | [Manage Information Technology (IT)](08-manage-information-technology-it.md) | 7 | 44 | 326 |
-| 9.0 | [Manage Financial Resources](09-manage-financial-resources.md) | 11 | 47 | 268 |
-| 10.0 | [Acquire, Construct, and Manage Assets](10-acquire-construct-and-manage-assets.md) | 4 | 22 | 92 |
-| 11.0 | [Manage Enterprise Risk, Compliance, Remediation, and Resiliency](11-manage-enterprise-risk-compliance-remediation-and-resiliency.md) | 4 | 16 | 57 |
-| 12.0 | [Manage External Relationships](12-manage-external-relationships.md) | 5 | 23 | 55 |
-| 13.0 | [Develop and Manage Business Capabilities](13-develop-and-manage-business-capabilities.md) | 10 | 46 | 271 |
+| 1.0 | [Develop Vision and Strategy](01-develop-vision-and-strategy.md) | 4 | 24 | 130 |
+| 2.0 | [Develop and Manage Products and Services](02-develop-and-manage-products-and-services.md) | 3 | 12 | 107 |
+| 3.0 | [Market and Sell Products and Services](03-market-and-sell-products-and-services.md) | 5 | 31 | 213 |
+| 4.0 | [Manage Supply Chain for Physical Products](04-manage-supply-chain-for-physical-products.md) | 4 | 22 | 169 |
+| 5.0 | [Deliver Services](05-deliver-services.md) | 4 | 12 | 72 |
+| 6.0 | [Manage Customer Service](06-manage-customer-service.md) | 5 | 26 | 98 |
+| 7.0 | [Develop and Manage Human Resources](07-develop-and-manage-human-resources.md) | 8 | 37 | 165 |
+| 8.0 | [Manage Information Technology (IT)](08-manage-information-technology-it.md) | 7 | 44 | 325 |
+| 9.0 | [Manage Financial Resources](09-manage-financial-resources.md) | 11 | 47 | 267 |
+| 10.0 | [Acquire, Construct, and Manage Assets](10-acquire-construct-and-manage-assets.md) | 4 | 22 | 91 |
+| 11.0 | [Manage Enterprise Risk, Compliance, Remediation, and Resiliency](11-manage-enterprise-risk-compliance-remediation-and-resiliency.md) | 4 | 16 | 56 |
+| 12.0 | [Manage External Relationships](12-manage-external-relationships.md) | 5 | 23 | 54 |
+| 13.0 | [Develop and Manage Business Capabilities](13-develop-and-manage-business-capabilities.md) | 10 | 46 | 270 |
 
 ---
 

@@ -96,8 +96,6 @@ Overseeing key back-office processes for organizations. This category includes p
 
 </details>
 
-  - 9.0 Manage Financial Resources `17058` — Overseeing key back-office processes for organizations. This category includes process groups related to planning and management accounting, revenue accounting, general accounting and reporting, fixed-asset project accounting, payroll, accounts payable and expense reimbursements, treasury operations, internal controls, tax management, international funds/consolidation, and global trade services.
-
 
 ## 9.1 Perform planning and management accounting `10728`
 

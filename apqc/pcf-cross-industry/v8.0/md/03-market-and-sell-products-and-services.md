@@ -122,8 +122,6 @@ Outlining process groups related to understanding markets, customers, and capabi
 
 </details>
 
-  - 3.0 Market and Sell Products and Services `10004` — Outlining process groups related to understanding markets, customers, and capabilities; developing marketing strategies; executing marketing plans; developing sales strategies; developing and managing marketing plans; and managing sales partners and alliances.
-
 
 ## 3.1 Understand markets, customers, and capabilities `10101`
 

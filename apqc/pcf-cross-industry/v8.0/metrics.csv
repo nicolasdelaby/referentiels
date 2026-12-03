@@ -1,4 +1,4 @@
-pcf_id,hierarchy_id,category,metric_id,metric,formula,unit
+id,hierarchy_id,category,metric_id,metric,formula,unit
 10002,1.0,Process Efficiency,101339,Number of new businesses launched over the past three reporting periods per $100 million R&D spend (three reporting periods prior),Number of new businesses/services launched over the past three years / (Research and development (R&D) costs (three reporting periods prior) * 0.000000010),new businesses
 10002,1.0,Process Efficiency,101337,Number of new businesses launched over the past three reporting periods per $1 billion revenue (current reporting period),Number of new businesses/services launched over the past three years / (Total business entity revenue * 0.000000001),new businesses
 10018,1.1.2,Process Efficiency,106127,Actual Open-to-buy retail inventory as a percentage of planned retail inventory,Actual Open-to-buy inventory as a percentage of planned inventory,percent

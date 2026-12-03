@@ -1,4 +1,4 @@
-pcf_id,name,observed_task,automation,tools,hours_per_year,status,source
+id,name,observed_task,automation,tools,hours_per_year,status,source
 11779,"Develop and manage sales proposals, bids, and quotes","Quotes typed in Word at the office after each site visit; no answer means a phone call, when someone remembers","Quote built on site from a price list and sent before leaving; automatic reminders on day 3 and day 10","quoting tool, e-mail",120,proposed,owner interview
 10394,"Receive customer problems, requests, and inquiries","Calls missed while the plumbers are on a job; voicemails listened to in the evening","Missed call answered by an SMS with a request form; requests land in one shared list","phone system, form",80,proposed,owner interview
 20065,"Identify, select, and assign resources","Owner assigns the next day's jobs by text message every evening","Shared schedule: jobs suggested by skill and location, plumber notified on the phone","scheduling app",90,proposed,owner interview
