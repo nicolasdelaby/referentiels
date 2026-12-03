@@ -2,11 +2,6 @@ MIT License
 
 Copyright (c) 2026 Nicolas Delaby
 
-This licence covers this repository's own work: the code (`ref.py`, `tests/`) and the hand-written
-documentation (`README.md`, `SKILL.md`, `CLAUDE.md`, each framework's `GUIDE.md`). It does NOT cover the
-frameworks themselves (each `<publisher>/<framework>/v<version>/` folder), which stay under their
-publisher's licence: see `NOTICE.md`.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
