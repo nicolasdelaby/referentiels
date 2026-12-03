@@ -15,7 +15,7 @@ a path or a name, check that it does not break this.
   PCF Cross-Industry 8.0 (2 Dec 2026).
 - **Is not**: a place for interpretations. **No client mappings, no organisation's own processes, no ISO
   correspondence** here (decision of 2 Dec 2026). What is specific to an organisation lives with it and
-  links to the frameworks through the PCF ID. Only exception: each framework's `GUIDE.md` (our usage notes: when to
+  links to the frameworks through the PCF ID. Examples in `examples/` are **fictional businesses only**, never a real client. Only exception: each framework's `GUIDE.md` (our usage notes: when to
   use it, weights, pitfalls), kept apart from the data.
 
 ## Maintenance rules
@@ -97,3 +97,5 @@ land in the same place, with no `git diff` beyond dates).
   documentation; `NOTICE.md` for the frameworks, with a no-affiliation statement; `ref.py` writes APQC's
   notice next to the CSV files (`v<version>/NOTICE.md`); `tests/` (standard `unittest`); README for
   readers outside the organisation.
+- **3 Dec 2026** — v1.1: `examples/plumbing/`, a fictional mapping that shows the method end to end
+  (checked by the tests); an excerpt in the README.

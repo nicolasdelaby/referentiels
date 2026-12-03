@@ -96,5 +96,14 @@ class Check(unittest.TestCase):
         self.assertEqual(code, 0, out)
 
 
+class Examples(unittest.TestCase):
+    def test_every_example_passes_check(self):
+        sheets = sorted((REF.parent / "examples").glob("*/mapping.csv"))
+        self.assertTrue(sheets)
+        for sheet in sheets:
+            code, out = run("check", str(sheet))
+            self.assertEqual(code, 0, f"{sheet}: {out}")
+
+
 if __name__ == "__main__":
     unittest.main()

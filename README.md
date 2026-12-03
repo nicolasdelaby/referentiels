@@ -54,6 +54,22 @@ The repository stays **raw**: it holds the frameworks and the tools to read them
 interpretations. Client mappings, procedure sheets and an organisation's own processes live elsewhere
 (with whoever uses them), linked through the PCF ID.
 
+## An example
+
+A six-person plumbing business (fictional) says *"we spend our evenings on paperwork"*. Seven tasks, each
+filed under its APQC process with its ID and official title — 610 hours a year that the hand-offs between
+quote, schedule, invoice and collections give back:
+
+| PCF ID | APQC element | What the owner described | h / year |
+|---|---|---|---|
+| 11779 | 3.5.3 · Develop and manage sales proposals, bids, and quotes | Quotes typed at the office, chased by phone | 120 |
+| 10743 | 9.2.2 · Invoice customer | Invoice written from a paper job sheet a week later | 150 |
+| 10745 | 9.2.4 · Manage and process collections | Unpaid invoices checked once a month | 60 |
+| … | | | |
+
+Full mapping, gains measured with APQC's own metrics, and what the diagnosis did not look at:
+[`examples/plumbing/`](examples/plumbing/README.md).
+
 ## What the repository contains
 
 ```
@@ -66,6 +82,7 @@ referentiels/
 ├── CLAUDE.md                     how to maintain and evolve this repository
 ├── ref.py                        the tool: search, read, check, update
 ├── tests/                        python3 -m unittest discover tests
+├── examples/                     fictional mappings that show the method (checked by the tests)
 ├── apqc/                         one folder per publisher
 │   └── pcf-cross-industry/       one folder per framework — here the cross-industry PCF
 │       ├── GUIDE.md              our guide: when to use it, map, pitfalls
